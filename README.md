@@ -97,6 +97,9 @@ This repository tracks top **SaaS platforms** and **open-source projects** for *
 - **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)** [<img src="https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/UKGovernmentBEIS/inspect_ai/stargazers) 🔎  
   Open-source framework developed by the AI Safety Institute for structured evaluation of language model capabilities, safety risks, and agentic workflows.
 
+- **[Promptblast](https://github.com/scrapertweeter3-prog/pk-prompt-blast)** [<img src="https://img.shields.io/github/stars/scrapertweeter3-prog/pk-prompt-blast?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/scrapertweeter3-prog/pk-prompt-blast/stargazers) 🧭  
+  Single-file standard-library Python tool that maps prompt dependency graphs: registers which prompts feed which, returns the blast radius of a prompt change, and walks the minimum retest order breadth-first with cycle-safe traversal (maintained by Poket Dev).
+
 ---
 
 ### 💡 Open-Source Architecture Patterns
